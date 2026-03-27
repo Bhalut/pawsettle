@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Pawsettle">
+  <defs>
+    <linearGradient id="pawsettle-mark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E6A86" />
+      <stop offset="100%" stop-color="#133E50" />
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="56" height="56" rx="18" fill="url(#pawsettle-mark)" />
+  <path
+    d="M23 18h11.5c7.18 0 12 4.34 12 10.7c0 6.27-4.7 10.45-11.7 10.45H29v8.85h-6V18Zm6 16.15h5.2c3.86 0 6.16-1.78 6.16-5.2c0-3.45-2.3-5.15-6.16-5.15H29v10.35Z"
+    fill="#F7FAF9"
+  />
+  <circle cx="45" cy="20" r="5" fill="#E78A49" />
+</svg>

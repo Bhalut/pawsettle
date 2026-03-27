@@ -1,0 +1,92 @@
+:root {
+  /* Core Colors - Refined Slate Palette */
+  --ps-color-page: #f9fafb;
+  --ps-color-page-alt: #f3f4f6;
+  
+  /* Glass Surfaces - More subtle and layered */
+  --ps-color-surface: rgba(255, 255, 255, 0.7);
+  --ps-color-surface-strong: rgba(255, 255, 255, 0.9);
+  --ps-color-surface-hover: rgba(255, 255, 255, 0.85);
+
+  /* Borders - Thinner and more subtle */
+  --ps-color-border: rgba(226, 232, 240, 0.8);
+  --ps-color-border-strong: rgba(203, 213, 225, 0.9);
+  --ps-color-border-glass: rgba(255, 255, 255, 0.3);
+  
+  /* Typography Colors - Higher contrast slate */
+  --ps-color-text: #020617; /* Slate 950 */
+  --ps-color-text-muted: #475569; /* Slate 600 */
+  --ps-color-text-dim: #94a3b8; /* Slate 400 */
+  
+  /* Brand Primary - Vibrant Modern Indigo */
+  --ps-color-brand: #6366f1; /* Indigo 500 */
+  --ps-color-brand-strong: #4f46e5; /* Indigo 600 */
+  --ps-color-brand-light: #818cf8; /* Indigo 400 */
+  --ps-color-brand-fading: #c7d2fe; /* Indigo 200 */
+  
+  /* Semantic Colors */
+  --ps-color-accent: #f59e0b;
+  --ps-color-success: #10b981;
+  --ps-color-success-strong: #059669;
+  --ps-color-warning: #f97316;
+  --ps-color-danger: #ef4444;
+  --ps-color-danger-strong: #dc2626;
+  --ps-color-info: #3b82f6;
+
+  /* Typography - Premium Pairings */
+  --ps-font-display: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --ps-font-body: 'Inter', system-ui, -apple-system, sans-serif;
+
+  /* Spacing - Compact but breathable */
+  --ps-space-1: 0.25rem;
+  --ps-space-2: 0.5rem;
+  --ps-space-3: 0.75rem;
+  --ps-space-4: 1rem;
+  --ps-space-5: 1.25rem;
+  --ps-space-6: 1.5rem;
+  --ps-space-8: 2rem;
+  --ps-space-10: 2.5rem;
+  --ps-space-12: 3rem;
+  --ps-space-16: 4rem;
+
+  /* Radii - Softer Apple-like curves */
+  --ps-radius-sm: 0.375rem;
+  --ps-radius-md: 0.75rem;
+  --ps-radius-lg: 1rem;
+  --ps-radius-xl: 1.5rem;
+  --ps-radius-full: 9999px;
+
+  /* Component Shadows - Multi-layered and soft */
+  --ps-shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  --ps-shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+  --ps-shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+  --ps-shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+  --ps-shadow-glass: 0 4px 14px 0 rgba(79, 70, 229, 0.08);
+  
+  /* Focus Rings */
+  --ps-focus-ring: 0 0 0 4px rgba(99, 102, 241, 0.2);
+  --ps-focus-ring-danger: 0 0 0 4px rgba(239, 68, 68, 0.2);
+
+  /* Transitions */
+  --ps-transition-fast: 150ms cubic-bezier(0.4, 0, 0.2, 1);
+  --ps-transition-base: 250ms cubic-bezier(0.4, 0, 0.2, 1);
+  --ps-transition-smooth: 400ms cubic-bezier(0.16, 1, 0.3, 1);
+
+  /* Animations */
+  --ps-motion-duration-entrance: 500ms;
+  --ps-motion-duration-exit: 300ms;
+  --ps-motion-easing-emphasized: cubic-bezier(0.05, 0.7, 0.1, 1);
+  --ps-motion-easing-standard: cubic-bezier(0.4, 0, 0.2, 1);
+  --ps-motion-standard-entrance: var(--ps-motion-duration-entrance) var(--ps-motion-easing-emphasized);
+  --ps-motion-standard-exit: var(--ps-motion-duration-exit) var(--ps-motion-easing-standard);
+
+  /* Additional Surfaces */
+  --ps-color-border-subtle: rgba(226, 232, 240, 0.5);
+  --ps-color-bg-subtle: rgba(241, 245, 249, 0.6);
+
+  /* Extended Radii */
+  --ps-radius-2xl: 1.75rem;
+
+  /* Container */
+  --ps-max-width: 72rem;
+}
