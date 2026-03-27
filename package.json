@@ -1,0 +1,22 @@
+{
+  "name": "pawsettle",
+  "version": "1.0.0",
+  "description": "A pet insurance reimbursement platform where pet owners submit medical invoices and support agents review them through a structured claim lifecycle.",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "test": "exit 0",
+    "prepare": "husky"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "type": "commonjs",
+  "devDependencies": {
+    "@commitlint/cli": "^20.5.0",
+    "@commitlint/config-conventional": "^20.5.0",
+    "husky": "^9.1.7"
+  }
+}

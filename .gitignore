@@ -1,0 +1,46 @@
+# OS
+.DS_Store
+Thumbs.db
+*.icloud
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+ENV/
+env/
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+/backend/db.sqlite3
+/backend/media/
+/backend/staticfiles/
+
+# Node.js
+node_modules/
+.npm
+/frontend/dist/
+/frontend/coverage/
+.eslintcache
+
+# Environment
+.env
+.env.*
+!.env.example
+!backend/.env.example
+!frontend/.env.example
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
